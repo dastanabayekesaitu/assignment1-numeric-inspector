@@ -57,6 +57,7 @@ Answers to the analysis questions:
 D. Implementation and Results
 
 My source code is located in src/numeric_inspector.asm.
+And screenshots of program executions are located in docs/screenshots/.
 
 I used several instructions in my program:
 
